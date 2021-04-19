@@ -10,7 +10,7 @@ Welcome to the `askdonors` wiki!
     * Can exact map location (or PIN?) as input?
   * fields?? thing needed?
   * How to feed the response data to front-end? A back server in the middle?
-   * App Script?
+    * App Script?
 * Dashboard displays the feed on a page
   * Filters - region, requirement, ...?
   * FB comment box below every feed item (i.e. requirement)
