@@ -1,7 +1,10 @@
 Welcome to the `askdonors` wiki!
 
 ## Scope
-* Person in need asks for help on google form
+* Person in need asks for help in a form
+  * Google form? (so that it's easily customisable?)
+    * Embed in the dashboard somehow?
+    * Can exact map location (or PIN?) as input?
   * fields?? thing needed?
   * How to feed the response data to front-end? A back server in the middle?
 * Dashboard displays the feed on a page
