@@ -2,6 +2,7 @@ Welcome to the `askdonors` wiki!
 
 ## Contributors
   * [LinkedIn post](https://www.linkedin.com/posts/harikesh-singh-22536038_we-are-collaborating-on-an-opensource-project-activity-6789769266380972032-aq7T)
+  * [Mihir Kumar](https://github.com/MiKr13) - JS, OSS, Openness
 
 ## Scope
 * Person in need asks for help in a form
