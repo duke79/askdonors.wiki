@@ -2,7 +2,8 @@ Welcome to the `askdonors` wiki!
 
 ## Contributors
   * [LinkedIn post](https://www.linkedin.com/posts/harikesh-singh-22536038_we-are-collaborating-on-an-opensource-project-activity-6789769266380972032-aq7T)
-  * [Mihir Kumar](https://github.com/MiKr13) - JS (exposed to React), OSS, Openness, Devops
+  * [Mihir Kumar](https://github.com/MiKr13) - JS (exposed to React), OSS, Openness, devops
+  * [Dinesh KS](https://www.linkedin.com/in/dhinesh-ks-836268168/) - JS, React, Product
 
 ## Scope
 * Person in need asks for help in a form
